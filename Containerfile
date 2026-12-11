@@ -1,4 +1,4 @@
-FROM ghcr.io/projectbluefin/dakota-gaming:stable@sha256:a6d9e6446653aaf9eb8bab8a17158817f78f8dcb2de75fdd52906c2854c3178c
+FROM ghcr.io/projectbluefin/dakota-gaming:stable@sha256:7947628e1b5e24311ce47d46d9f525d6754769735c3d1c087e1a70fe68eb4fff
 
 # AMD overclocking
 COPY build_scripts/amd-overclock.sh /tmp/amd-overclock.sh
